@@ -1,0 +1,29 @@
+site_name: Документация Cat API
+
+theme:
+  name: material # Подключили тему material
+  language: ru # Включили русский язык интерфейса
+  palette:
+    primary: indigo # Настроили цвет indigo
+    accent: deep purple
+  features:
+    - content.code.copy # Кнопка копирования кода
+
+# Самая важная часть, которой не хватало:
+markdown_extensions:
+  - admonition              # Включает плашки !!! note
+  - pymdownx.details        # Позволяет сворачивать плашки
+  - pymdownx.superfences    # Позволяет вкладывать код в плашки
+  - pymdownx.highlight:     # Подсветка синтаксиса
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - tables                  # Улучшенная поддержка таблиц
+
+# Навигационное меню (слева направо или сверху вниз)
+nav:
+  - Главная: index.md
+  - API Методы:
+      - Получить котика: cats/get-cat.md
+  - О проекте: about.md
+
